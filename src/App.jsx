@@ -1,6 +1,6 @@
 import React from "react";
-import ListFilteringApp from "./components/ListFilteringApp";
+import CounterApp from "./components/CounterApp";
 
 export default function App() {
-  return <ListFilteringApp />;
+  return <CounterApp />;
 }
