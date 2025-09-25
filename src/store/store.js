@@ -1,8 +1,11 @@
-import { configureStore } from "@reduxjs/toolkit";
-import cartReducer from "../features/cart/cartSlice";
+// src/store/store.js
+import { configureStore } from '@reduxjs/toolkit';
+import weatherReducer from './weatherSlice';
 
-export default configureStore({
+const store = configureStore({
   reducer: {
-    cart: cartReducer,
+    weather: weatherReducer,
   },
 });
+
+export default store;

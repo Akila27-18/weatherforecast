@@ -1,22 +1,2 @@
 @import "tailwindcss";
 
-/* 🔹 Custom global styles */
-body {
-  @apply font-sans bg-gray-50 text-gray-800;
-}
-
-/* 🔹 Headings */
-h1, h2, h3, h4, h5, h6 {
-  @apply font-bold text-gray-900;
-}
-
-/* 🔹 Links */
-a {
-  @apply text-blue-600 hover:text-blue-800 transition-colors;
-}
-
-/* 🔹 Buttons */
-button {
-  @apply px-4 py-2 rounded-lg font-medium shadow 
-         bg-blue-600 text-white hover:bg-blue-700 transition;
-}
